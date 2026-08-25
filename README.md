@@ -1,155 +1,143 @@
 # 📊 Data Analysis Dashboard
 
-## Overview
+A professional Streamlit-based Data Analysis Dashboard that allows users to upload CSV datasets, explore data, generate visualizations, perform exploratory data analysis, and train machine learning models.
 
-Data Analysis Dashboard is an interactive web application built using Python and Streamlit that allows users to upload CSV datasets and perform automated data analysis. The dashboard provides dataset insights, statistical summaries, missing value analysis, visualizations, and downloadable reports through an easy-to-use interface.
-
-This project demonstrates practical skills in Python programming, data analysis, data visualization, and dashboard development.
+The dashboard is designed as an all-in-one platform for understanding datasets and performing basic predictive analysis without writing code.
 
 ---
 
-## Features
+## 🚀 Features
 
-* Upload and analyze CSV datasets
-* Dataset preview and exploration
-* Dataset information (rows, columns, column names)
-* Missing value analysis
-* Statistical summary generation
-* Interactive KPI cards
-* Dynamic column selection
-* Bar chart visualization
-* Line chart visualization
-* Histogram distribution analysis
-* Pie chart visualization
-* Download processed dataset
-* Fast data loading using Python decorators
+### 📤 CSV Dataset Upload
+
+- Upload CSV datasets directly from the sidebar
+- Automatic dataset loading
+- Basic data cleaning
+- Empty rows and columns removal
+- Column name cleaning
+- Dataset status information
+
+### 📋 Dataset Overview
+
+- Number of rows
+- Number of columns
+- Missing values
+- Duplicate rows
+- Numerical columns
+- Categorical columns
+- Dataset preview
+
+### 🔍 Exploratory Data Analysis
+
+- Descriptive statistics
+- Missing-value analysis
+- Duplicate detection
+- Numerical and categorical data analysis
+- Correlation analysis
+- Automatic dataset insights
+
+### 📈 Data Visualization
+
+The dashboard supports different types of charts for exploring relationships and distributions in the dataset.
+
+Examples include:
+
+- Bar charts
+- Line charts
+- Histograms
+- Scatter plots
+- Box plots
+- Correlation visualizations
+
+### 🤖 Machine Learning
+
+The Machine Learning module supports:
+
+#### Regression
+
+- Linear Regression
+- Decision Tree Regression
+- Random Forest Regression
+
+Regression metrics:
+
+- MAE
+- RMSE
+- R² Score
+
+#### Classification
+
+- Logistic Regression
+- Decision Tree Classification
+- Random Forest Classification
+
+Classification metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+
+### 🏆 Model Comparison
+
+Multiple machine learning models can be compared using the same dataset and selected features.
+
+The dashboard identifies the best-performing model based on:
+
+- R² score for regression
+- Accuracy for classification
+
+### 🔮 Prediction
+
+After training a model, users can enter new feature values and generate:
+
+- Regression predictions
+- Classification predictions
+
+### 📥 Export
+
+Users can download:
+
+- Cleaned/current dataset
+- Regression model comparison results
+- Classification model comparison results
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-### Programming Language
-
-* Python
-
-### Data Analysis
-
-* Pandas
-* NumPy
-
-### Data Visualization
-
-* Matplotlib
-
-### Dashboard Development
-
-* Streamlit
-
-### Version Control
-
-* Git
-* GitHub
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Dashboard and user interface |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Scikit-learn | Machine learning |
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-DataAnalysisDashboard
+DataAnalysisDashboard/
 │
 ├── app.py
-├── analysis.py
+│
+├── pages/
+│   ├── 1_Overview.py
+│   ├── 2_EDA.py
+│   ├── 3_Visualization.py
+│   └── 4_Machine_Learning.py
+│
 ├── data/
+│   └── sample_data.csv
+│
+├── assets/
+│   └── ...
 │
 ├── requirements.txt
-└── README.md
-```
-
----
-
-## Installation
-
-### Clone Repository
-
-```bash
-git clone https://github.com/Harshalpatil66/DataAnalysisDashboard.git
-cd DataAnalysisDashboard
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run Application
-
-```bash
-python -m streamlit run app.py
-```
-
-### Open Dashboard
-
-```text
-http://localhost:8501
-```
-
----
-
-## Dashboard Functionalities
-
-### Dataset Analysis
-
-* Preview uploaded datasets
-* Explore dataset structure
-* Identify missing values
-* Generate statistical summaries
-
-### Data Visualization
-
-* Bar Charts
-* Line Charts
-* Histograms
-* Pie Charts
-
-### Data Insights
-
-* Mean
-* Maximum Value
-* Minimum Value
-* Distribution Analysis
-
----
-
-## Skills Demonstrated
-
-* Python Programming
-* Data Analysis
-* Data Visualization
-* Dashboard Development
-* CSV Data Processing
-* Streamlit Framework
-* Object-Oriented Programming Concepts
-* Python Decorators
-* Git & GitHub Version Control
-
----
-
-## Future Improvements
-
-* Machine Learning Predictions
-* Advanced Data Analytics
-* Export Reports as PDF
-* Database Integration
-* User Authentication
-* Cloud Deployment
-
----
-
-## Author
-
-**Harshal Patil**
-
-Diploma in Computer Technology
-
-Aspiring Python Developer | Data Analytics Enthusiast | Web Development Learner
+├── README.md
+├── .gitignore
+└── LICENSE
